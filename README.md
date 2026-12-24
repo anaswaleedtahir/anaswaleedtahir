@@ -33,11 +33,11 @@ Lets AI agents look things up in the docs instead of guessing.
 
 ## Kosmos
 
-An online shop backend split into small services that talk through events.
+An online shop split into small services that talk through events. Accounts and catalog are built; orders and notifications are next.
 
 **[Code](https://github.com/anaswaleedtahir/kosmos)** · [Design decisions](https://github.com/anaswaleedtahir/kosmos/tree/main/docs/adr)
 
-<a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="100%" alt="Kosmos architecture: a Next.js store, three services, a Pub/Sub event bus and a notification service"></picture></a>
+<a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="100%" alt="Kosmos architecture: a Next.js store, accounts and catalog services and a Pub/Sub event bus, with orders and notifications planned"></picture></a>
 
 ## Strata
 
@@ -81,6 +81,6 @@ Built a tool that compared speech-to-text providers (Whisper, Gemini, AssemblyAI
 
 ## Skills
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"><img src="./assets/skills-light.svg" width="100%" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Postgres, Redis, Celery, Claude, Gemini, LangChain, MCP, Supabase, Google Cloud, Docker, GitHub Actions, Tailwind"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"><img src="./assets/skills-light.svg" width="100%" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Postgres, Redis, Celery, Claude, Gemini, LangChain, MCP, Supabase, Google Cloud, Docker, GitHub Actions, Tailwind, Vue.js, Azure"></picture></p>
 
 <p><b>Hiring for an AI or backend role?</b> <a href="mailto:anaswaleedtahir@gmail.com">Send me an email</a></p>

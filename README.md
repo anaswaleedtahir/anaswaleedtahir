@@ -15,28 +15,37 @@ Lahore, Pakistan (UTC+5) · Works with US, UK and EU teams
 
 ## Clip Insights
 
-Turns YouTube videos into study notes, with an AI chatbot. I'm the top contributor on a five-person project.<br>
+Turns YouTube videos into study notes, with an AI chatbot. I'm the top contributor on a five-person project.
+
 **[Add to Chrome](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Website](https://clipinsights.org) · [Code](https://github.com/Clip-Insights)
 
 <a href="https://clipinsights.org"><img src="./assets/clip-insights.gif" width="100%" alt="Clip Insights demo: capture a video frame, add a note, ask the chatbot a question, then export a PDF"></a>
 
 ## Supabase Docs MCP Server
 
-Lets AI agents look things up in the docs instead of guessing.<br>
+Lets AI agents look things up in the docs instead of guessing.
+
 **[Try the live demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)** · [Benchmark](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md) · [Code](https://github.com/anaswaleedtahir/supabase-docs-mcp)
 
 <a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mcp-dark.svg"><img src="./assets/mcp-light.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></picture></a>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tally-dark.svg"><img src="./assets/tally-light.svg" width="100%" alt="Benchmark: 63 of 72 right without my server, 71 of 72 with it"></picture></p>
 
-## Kosmos and Strata
+## Kosmos
 
-**[Kosmos](https://github.com/anaswaleedtahir/kosmos)**: event-driven shop built with FastAPI microservices · **[Strata](https://github.com/anaswaleedtahir/strata)**: Django property marketplace with live chat
+An online shop backend split into small services that talk through events.
 
-<p>
-<a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="412" alt="Kosmos architecture: a Next.js store, three services, a Pub/Sub event bus and a notification service"></picture></a>
-<a href="https://github.com/anaswaleedtahir/strata"><img src="./assets/strata.gif" width="412" alt="Strata property search and buyer to owner chat, with demo data"></a>
-</p>
+**[Code](https://github.com/anaswaleedtahir/kosmos)** · [Design decisions](https://github.com/anaswaleedtahir/kosmos/tree/main/docs/adr)
+
+<a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="100%" alt="Kosmos architecture: a Next.js store, three services, a Pub/Sub event bus and a notification service"></picture></a>
+
+## Strata
+
+A Django property marketplace with search and live chat between buyers and owners.
+
+**[Code](https://github.com/anaswaleedtahir/strata)**
+
+<a href="https://github.com/anaswaleedtahir/strata"><img src="./assets/strata.gif" width="100%" alt="Strata property search and buyer to owner chat, with demo data"></a>
 
 ## Experience
 

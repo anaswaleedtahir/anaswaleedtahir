@@ -1,63 +1,105 @@
-![gitartwork](gitartwork.svg)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Anas Waleed Tahir, AI and backend engineer. With my MCP search tool, Claude passed 98.6% of benchmark trials, up from 87.5% without it.">
+</picture>
+</p>
 
-# 💫 About Me:
-🔭 Building AI-powered systems & Python microservices<br>🤖 Working with Claude Code & Amazon Bedrock to automate real-world workflows<br>👯 Open to collaborating on AI Engineering, FastAPI/Django backends & full-stack apps<br>🌱 Deepening expertise in distributed systems, cloud-native architecture & LLMs<br>📍 Lahore, Pakistan · BS Data Science @ University of the Punjab
+**Open to full-time remote roles** in AI engineering and Python backend. Based in Lahore, Pakistan (UTC+5), with experience working asynchronously with US, UK and EU teams.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anas-waleed-tahir-9a5b78214) [![DataCamp](https://img.shields.io/badge/DataCamp-05192D?logo=datacamp&logoColor=65FF8F)](https://www.datacamp.com/portfolio/anastahir)
+**[Email me](mailto:anaswaleedtahir@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/) · [Clip Insights, live product](https://clipinsights.org) · [MCP server, live demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)
+
+## At a glance
+
+| Result | Where |
+| :-- | :-- |
+| **1,500+ users** | on the multi-tenant EdTech SaaS I worked on, across 10+ organizations |
+| **30–40% faster logins** | after I moved analytics logging out of the request path |
+| **87.5% → 98.6%** | benchmark pass rate for Claude Sonnet once it could use my MCP server |
+| **Regional finalist** | in the ICPC programming contest, 2025 |
+
+## Selected work
+
+### [Supabase Docs MCP Server](https://github.com/anaswaleedtahir/supabase-docs-mcp)
+
+A public server that lets AI agents search the Supabase Edge Functions docs and cite what they find.
+
+- **Tested, not assumed:** I ran 24 questions, 3 times each, with and without the tool, and tracked cost per question too ($0.011 without, $0.022 with).
+- **Checked the judge:** the first LLM judge failed four correct answers. I found them by hand, then fixed the rubric and the judge model.
+- **Honest results:** the repo also covers [what didn't work](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md#what-didnt-work) and the benchmark's limits.
+
+`TypeScript` `MCP` `Supabase Edge Functions` `pgvector` `GitHub Actions`
+
+### [Clip Insights](https://github.com/Clip-Insights)
+
+A Chrome extension and web app that turn YouTube videos into study notes, with AI summaries and a chatbot that answers from the transcript. **[Install it](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Visit the site](https://clipinsights.org)
+
+- **My role:** it began as a five-person final-year project. I'm now the top contributor across its [backend](https://github.com/Clip-Insights/backend), [extension](https://github.com/Clip-Insights/chrome-extension), [web app](https://github.com/Clip-Insights/web-app) and [website](https://github.com/Clip-Insights/main-site).
+- **How chat works:** it finds the most relevant transcript passages for each question, then streams an answer based on them.
+
+`Python` `Django REST` `RAG` `CockroachDB` `React` `TypeScript` `AWS S3` `Cloud Run`
+
+<details>
+<summary><b>See how a question gets answered</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+  ext["Chrome extension<br/>on YouTube"] -->|question| api["Django API"]
+  api -->|"find closest passages"| db[("CockroachDB<br/>transcript vectors")]
+  db -->|"top matches"| api
+  api -->|"passages + recent chat"| llm["LLM provider<br/>(Gemini or Fireworks)"]
+  llm -->|"tokens"| api
+  api -->|"streamed answer"| ext
+```
+
+</details>
+
+### [Kosmos](https://github.com/anaswaleedtahir/kosmos)
+
+An e-commerce backend I built to learn microservices properly: four FastAPI services, each with its own database, communicating through events.
+
+- **Security:** RS256 tokens that each service can verify on its own, refresh-token rotation and role-based access.
+- **Reasoning included:** 11 [decision records](https://github.com/anaswaleedtahir/kosmos/tree/main/docs/adr) explain the trade-offs.
+
+`FastAPI` `SQLAlchemy 2 async` `PostgreSQL` `Redis` `GCP Pub/Sub` `Next.js`
+
+**Also worth a look:** [Strata](https://github.com/anaswaleedtahir/strata), a Django real-estate platform with real-time chat and security scans in CI · [Quranic Verse Scout](https://github.com/zubayr-ahmad/Quranic-Verse-Scout), a team project for finding verses by meaning
+
+## Experience
+
+**Software Automation Engineer, Joblogic** · Nov 2026 – Present<br>
+UK field service management SaaS. I work on the automations and integrations team, with FastAPI, Vue.js and Azure.
+
+**Full Stack AI Software Engineer, Devsinc** · Apr 2025 – Oct 2026<br>
+Built AI and backend features for US and EU clients. On LifeHub Education, a multi-tenant EdTech SaaS, I:
+
+- **Built permission-aware RAG** on Vertex AI, so answers only use data the user's role and organization can see.
+- **Stopped production outages** caused by database connection storms, using PgBouncer pooling with Cloud Run.
+- **Cut login API latency by 30–40%** by moving analytics logging to background Celery jobs.
+- **Enforced tenant isolation in the ORM**, so a missed filter in a view can't leak another organization's data.
+
+**Software Engineer Intern, Techtics.AI** · Feb 2025 – Apr 2025<br>
+Built a tool that compared speech-to-text providers (Whisper, Gemini, AssemblyAI) on cost and accuracy, used to choose the production model.
+
+## Skills
+
+| Area | What I use |
+| :-- | :-- |
+| **AI** | RAG, embeddings, LLM evals, MCP, tool calling, Claude, Gemini, Vertex AI, LangChain |
+| **Backend** | Python, FastAPI, Django, Django REST Framework, Celery, SQLAlchemy |
+| **Data** | PostgreSQL, pgvector, Redis, CockroachDB, Elasticsearch |
+| **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
+| **Cloud** | GCP (Cloud Run, Pub/Sub), AWS (S3, EC2), Azure Container Apps, Docker, GitHub Actions |
+
+## Education and achievements
+
+- **BS in Data Science**, University of the Punjab (PUCIT), 2021 – 2025
+- **ICPC Regional Finalist**, 2025
+- **13th of 130 teams**, PUCon competitive programming, 2023
+- **Amal Academy Fellowship**, 2024
+- **Mentor** to a university team building a webhook delivery service for their final-year project
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [kosmos](https://github.com/anaswaleedtahir/kosmos) | Luxury cosmetics microservices platform — async FastAPI, Pub/Sub, Next.js storefront | FastAPI · PostgreSQL · Redis · Next.js |
-| [strata](https://github.com/anaswaleedtahir/strata) | Real-estate listings with advanced search, favourites & Docker deployment | Django · Python · Docker |
-| [career-ops](https://github.com/anaswaleedtahir/career-ops) | AI-powered job search system — 14 skill modes, Go dashboard, PDF generation, batch processing | Claude Code · JavaScript · Go |
-| [diabetes-prediction](https://github.com/anaswaleedtahir/diabetes_prediction_system) | ML model predicting diabetic conditions in female patients | Python · scikit-learn · pandas |
-
----
-
-# 💻 Tech Stack:
-
-**Languages**<br>
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-
-**Backend & APIs**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-
-**Frontend**<br>
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-**Databases & Caching**<br>
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-**AI / ML**<br>
-![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-
-**DevOps & Cloud**<br>
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![GCP](https://img.shields.io/badge/gcp-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Tools**<br>
-![JIRA](https://img.shields.io/badge/jira-%230052CC.svg?style=for-the-badge&logo=jira&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-# 📊 GitHub Stats:
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anaswaleedtahir&theme=codeSTACKr)<br/>
-
-![](https://streak-stats.demolab.com/?user=anaswaleedtahir&theme=codeSTACKr&hide_border=false&disable_animations=true)<br/>
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anaswaleedtahir&theme=codeSTACKr)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anaswaleedtahir&theme=codeSTACKr)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy-fork-two.vercel.app/?username=anaswaleedtahir&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-## 🔝 Contribution Summary
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anaswaleedtahir&theme=codeSTACKr&utcOffset=5)
-
----
-![](https://komarev.com/ghpvc/?username=anaswaleedtahir&style=flat&color=0e75b6)
+**Hiring for an AI or backend role?** [Send me an email](mailto:anaswaleedtahir@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/).

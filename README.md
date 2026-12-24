@@ -1,16 +1,16 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" width="100%" alt="Anas Waleed Tahir, AI and Backend Engineer. Open to full-time remote roles."></picture></p>
 
-<p align="center">
+<p>
 <b><a href="mailto:anaswaleedtahir@gmail.com">Email me</a></b> ·
 <a href="https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/">LinkedIn</a> ·
 Lahore, Pakistan (UTC+5) · Works with US, UK and EU teams
 </p>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-users-dark.svg"><img src="./assets/stat-users-light.svg" width="412" alt="1,500+ users across 10+ organizations on an EdTech platform I helped build"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-login-dark.svg"><img src="./assets/stat-login-light.svg" width="412" alt="30 to 40% faster logins on the same platform"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-eval-dark.svg"><img src="./assets/stat-eval-light.svg" width="412" alt="Claude's benchmark pass rate rose from 87.5% to 98.6% with my MCP tool"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-contest-dark.svg"><img src="./assets/stat-contest-light.svg" width="412" alt="13th of 130 teams at PUCon 2023, and ICPC regional finalist in 2025"></picture>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/crowd-dark.svg"><img src="./assets/crowd-light.svg" width="100%" alt="1,500+ people across 10+ organizations use the EdTech platform I helped build"></picture></p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logins-dark.svg"><img src="./assets/logins-light.svg" width="412" alt="Logins got 30 to 40% faster after I moved analytics logging out of the login request"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contest-dark.svg"><img src="./assets/contest-light.svg" width="412" alt="13th out of 130 teams at PUCon 2023, and ICPC regional finalist in 2025"></picture>
 </p>
 
 ## Clip Insights
@@ -22,16 +22,18 @@ Turns YouTube videos into study notes, with an AI chatbot. I'm the top contribut
 
 ## Supabase Docs MCP Server
 
-Gives AI agents the right docs, so they stop guessing.<br>
+Lets AI agents look things up in the docs instead of guessing.<br>
 **[Try the live demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)** · [Benchmark](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md) · [Code](https://github.com/anaswaleedtahir/supabase-docs-mcp)
 
-<a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mcp-demo-dark.svg"><img src="./assets/mcp-demo-light.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></picture></a>
+<a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mcp-dark.svg"><img src="./assets/mcp-light.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></picture></a>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tally-dark.svg"><img src="./assets/tally-light.svg" width="100%" alt="Benchmark: 63 of 72 right without my server, 71 of 72 with it"></picture></p>
 
 ## Kosmos and Strata
 
 **[Kosmos](https://github.com/anaswaleedtahir/kosmos)**: event-driven shop built with FastAPI microservices · **[Strata](https://github.com/anaswaleedtahir/strata)**: Django property marketplace with live chat
 
-<p align="center">
+<p>
 <a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="412" alt="Kosmos architecture: a Next.js store, three services, a Pub/Sub event bus and a notification service"></picture></a>
 <a href="https://github.com/anaswaleedtahir/strata"><img src="./assets/strata.gif" width="412" alt="Strata property search and buyer to owner chat, with demo data"></a>
 </p>
@@ -72,4 +74,4 @@ Built a tool that compared speech-to-text providers (Whisper, Gemini, AssemblyAI
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"><img src="./assets/skills-light.svg" width="100%" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Postgres, Redis, Celery, Claude, Gemini, LangChain, MCP, Supabase, Google Cloud, Docker, GitHub Actions, Tailwind"></picture></p>
 
-<p align="center"><b>Hiring for an AI or backend role?</b> <a href="mailto:anaswaleedtahir@gmail.com">Send me an email</a></p>
+<p><b>Hiring for an AI or backend role?</b> <a href="mailto:anaswaleedtahir@gmail.com">Send me an email</a></p>

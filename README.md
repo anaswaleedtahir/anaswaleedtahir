@@ -19,7 +19,7 @@ Turns YouTube videos into study notes, with an AI chatbot. I'm the top contribut
 
 **[Add to Chrome](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Website](https://clipinsights.org) · [Code](https://github.com/Clip-Insights)
 
-<a href="https://clipinsights.org"><img src="./assets/clip-insights.gif" width="100%" alt="Clip Insights demo: capture a video frame, add a note, ask the chatbot a question, then export a PDF"></a>
+<a href="https://clipinsights.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/clip-dark.svg"><img src="./assets/clip-light.svg" width="100%" alt="Clip Insights: snap a video frame, add a note, ask the chatbot, then export it all as a PDF"></picture></a>
 
 ## Supabase Docs MCP Server
 
@@ -45,7 +45,7 @@ A Django property marketplace with search and live chat between buyers and owner
 
 **[Code](https://github.com/anaswaleedtahir/strata)**
 
-<a href="https://github.com/anaswaleedtahir/strata"><img src="./assets/strata.gif" width="100%" alt="Strata property search and buyer to owner chat, with demo data"></a>
+<a href="https://github.com/anaswaleedtahir/strata"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/strata-dark.svg"><img src="./assets/strata-light.svg" width="100%" alt="Strata: search for a property, then chat live with the owner"></picture></a>
 
 ## Experience
 

@@ -1,72 +1,48 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Anas Waleed Tahir, AI and backend engineer. With my MCP search tool, Claude passed 98.6% of benchmark trials, up from 87.5% without it.">
-</picture>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" width="100%" alt="Anas Waleed Tahir, AI and Backend Engineer. Open to full-time remote roles."></picture></p>
+
+<p align="center">
+<b><a href="mailto:anaswaleedtahir@gmail.com">Email me</a></b> ·
+<a href="https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/">LinkedIn</a> ·
+Lahore, Pakistan (UTC+5) · Works with US, UK and EU teams
 </p>
 
-**Open to full-time remote roles** in AI engineering and Python backend. Based in Lahore, Pakistan (UTC+5), with experience working asynchronously with US, UK and EU teams.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-users-dark.svg"><img src="./assets/stat-users-light.svg" width="412" alt="1,500+ users across 10+ organizations on an EdTech platform I helped build"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-login-dark.svg"><img src="./assets/stat-login-light.svg" width="412" alt="30 to 40% faster logins on the same platform"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-eval-dark.svg"><img src="./assets/stat-eval-light.svg" width="412" alt="Claude's benchmark pass rate rose from 87.5% to 98.6% with my MCP tool"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-contest-dark.svg"><img src="./assets/stat-contest-light.svg" width="412" alt="13th of 130 teams at PUCon 2023, and ICPC regional finalist in 2025"></picture>
+</p>
 
-**[Email me](mailto:anaswaleedtahir@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/) · [Clip Insights, live product](https://clipinsights.org) · [MCP server, live demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)
+## Clip Insights
 
-## At a glance
+Turns YouTube videos into study notes, with an AI chatbot. I'm the top contributor on a five-person project.<br>
+**[Add to Chrome](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Website](https://clipinsights.org) · [Code](https://github.com/Clip-Insights)
 
-| Result | Where |
-| :-- | :-- |
-| **1,500+ users** | on the multi-tenant EdTech SaaS I worked on, across 10+ organizations |
-| **30–40% faster logins** | after I moved analytics logging out of the request path |
-| **87.5% → 98.6%** | benchmark pass rate for Claude Sonnet once it could use my MCP server |
-| **Regional finalist** | in the ICPC programming contest, 2025 |
+<a href="https://clipinsights.org"><img src="./assets/clip-insights.gif" width="100%" alt="Clip Insights demo: capture a video frame, add a note, ask the chatbot a question, then export a PDF"></a>
 
-## Selected work
+## Supabase Docs MCP Server
 
-### [Supabase Docs MCP Server](https://github.com/anaswaleedtahir/supabase-docs-mcp)
+Gives AI agents the right docs, so they stop guessing.<br>
+**[Try the live demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)** · [Benchmark](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md) · [Code](https://github.com/anaswaleedtahir/supabase-docs-mcp)
 
-A public server that lets AI agents search the Supabase Edge Functions docs and cite what they find.
+<a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mcp-demo-dark.svg"><img src="./assets/mcp-demo-light.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></picture></a>
 
-- **Tested, not assumed:** I ran 24 questions, 3 times each, with and without the tool, and tracked cost per question too ($0.011 without, $0.022 with).
-- **Checked the judge:** the first LLM judge failed four correct answers. I found them by hand, then fixed the rubric and the judge model.
-- **Honest results:** the repo also covers [what didn't work](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md#what-didnt-work) and the benchmark's limits.
+## Kosmos and Strata
 
-`TypeScript` `MCP` `Supabase Edge Functions` `pgvector` `GitHub Actions`
+**[Kosmos](https://github.com/anaswaleedtahir/kosmos)**: event-driven shop built with FastAPI microservices · **[Strata](https://github.com/anaswaleedtahir/strata)**: Django property marketplace with live chat
 
-### [Clip Insights](https://github.com/Clip-Insights)
-
-A Chrome extension and web app that turn YouTube videos into study notes, with AI summaries and a chatbot that answers from the transcript. **[Install it](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Visit the site](https://clipinsights.org)
-
-- **My role:** it began as a five-person final-year project. I'm now the top contributor across its [backend](https://github.com/Clip-Insights/backend), [extension](https://github.com/Clip-Insights/chrome-extension), [web app](https://github.com/Clip-Insights/web-app) and [website](https://github.com/Clip-Insights/main-site).
-- **How chat works:** it finds the most relevant transcript passages for each question, then streams an answer based on them.
-
-`Python` `Django REST` `RAG` `CockroachDB` `React` `TypeScript` `AWS S3` `Cloud Run`
-
-<details>
-<summary><b>See how a question gets answered</b></summary>
-<br>
-
-```mermaid
-flowchart LR
-  ext["Chrome extension<br/>on YouTube"] -->|question| api["Django API"]
-  api -->|"find closest passages"| db[("CockroachDB<br/>transcript vectors")]
-  db -->|"top matches"| api
-  api -->|"passages + recent chat"| llm["LLM provider<br/>(Gemini or Fireworks)"]
-  llm -->|"tokens"| api
-  api -->|"streamed answer"| ext
-```
-
-</details>
-
-### [Kosmos](https://github.com/anaswaleedtahir/kosmos)
-
-An e-commerce backend I built to learn microservices properly: four FastAPI services, each with its own database, communicating through events.
-
-- **Security:** RS256 tokens that each service can verify on its own, refresh-token rotation and role-based access.
-- **Reasoning included:** 11 [decision records](https://github.com/anaswaleedtahir/kosmos/tree/main/docs/adr) explain the trade-offs.
-
-`FastAPI` `SQLAlchemy 2 async` `PostgreSQL` `Redis` `GCP Pub/Sub` `Next.js`
-
-**Also worth a look:** [Strata](https://github.com/anaswaleedtahir/strata), a Django real-estate platform with real-time chat and security scans in CI · [Quranic Verse Scout](https://github.com/zubayr-ahmad/Quranic-Verse-Scout), a team project for finding verses by meaning
+<p align="center">
+<a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="412" alt="Kosmos architecture: a Next.js store, three services, a Pub/Sub event bus and a notification service"></picture></a>
+<a href="https://github.com/anaswaleedtahir/strata"><img src="./assets/strata.gif" width="412" alt="Strata property search and buyer to owner chat, with demo data"></a>
+</p>
 
 ## Experience
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/career-dark.svg"><img src="./assets/career-light.svg" width="100%" alt="Timeline: Techtics.AI intern from February 2025, Devsinc from April 2025 to October 2026, Joblogic from November 2026 to now"></picture></p>
+
+<details>
+<summary><b>Read the full experience and education</b></summary>
+<br>
 
 **Software Automation Engineer, Joblogic** · Nov 2026 – Present<br>
 UK field service management SaaS. I work on the automations and integrations team, with FastAPI, Vue.js and Azure.
@@ -82,17 +58,7 @@ Built AI and backend features for US and EU clients. On LifeHub Education, a mul
 **Software Engineer Intern, Techtics.AI** · Feb 2025 – Apr 2025<br>
 Built a tool that compared speech-to-text providers (Whisper, Gemini, AssemblyAI) on cost and accuracy, used to choose the production model.
 
-## Skills
-
-| Area | What I use |
-| :-- | :-- |
-| **AI** | RAG, embeddings, LLM evals, MCP, tool calling, Claude, Gemini, Vertex AI, LangChain |
-| **Backend** | Python, FastAPI, Django, Django REST Framework, Celery, SQLAlchemy |
-| **Data** | PostgreSQL, pgvector, Redis, CockroachDB, Elasticsearch |
-| **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
-| **Cloud** | GCP (Cloud Run, Pub/Sub), AWS (S3, EC2), Azure Container Apps, Docker, GitHub Actions |
-
-## Education and achievements
+**Education and achievements**
 
 - **BS in Data Science**, University of the Punjab (PUCIT), 2021 – 2025
 - **ICPC Regional Finalist**, 2025
@@ -100,6 +66,10 @@ Built a tool that compared speech-to-text providers (Whisper, Gemini, AssemblyAI
 - **Amal Academy Fellowship**, 2024
 - **Mentor** to a university team building a webhook delivery service for their final-year project
 
----
+</details>
 
-**Hiring for an AI or backend role?** [Send me an email](mailto:anaswaleedtahir@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/).
+## Skills
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"><img src="./assets/skills-light.svg" width="100%" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Postgres, Redis, Celery, Claude, Gemini, LangChain, MCP, Supabase, Google Cloud, Docker, GitHub Actions, Tailwind"></picture></p>
+
+<p align="center"><b>Hiring for an AI or backend role?</b> <a href="mailto:anaswaleedtahir@gmail.com">Send me an email</a></p>

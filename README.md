@@ -1,8 +1,8 @@
-<p><a href="https://anaswaleedtahir.com"><img src="./assets/header.svg" width="100%" alt="Anas Waleed Tahir, Full-Stack and AI Engineer. Open to full-time remote roles."></a></p>
+<p><a href="https://anaswaleedtahir.com"><img src="./assets/header.svg" width="100%" alt="Anas Waleed Tahir, AI Backend Engineer. Open to full-time remote roles."></a></p>
 
-[**Email me**](mailto:anaswaleedtahir@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/) · Lahore, Pakistan (UTC+5) · Experience with US, UK and EU teams
+[**anaswaleedtahir.com**](https://anaswaleedtahir.com) · [Email me](mailto:anaswaleedtahir@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/) · Lahore, Pakistan (UTC+5) · Experience with US, UK and EU teams
 
-I'm a Python-first software engineer who builds across the stack, from APIs and database design to web interfaces, AI retrieval and workflow automation. I'm currently building automations and integrations at **Joblogic**.
+I'm an AI backend engineer. I build Python APIs, retrieval and agent tools, and I measure whether the AI part actually helps. I currently work on automations and integrations at **Joblogic**.
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" alt="Professional experience"></picture></h2>
 
@@ -35,31 +35,31 @@ Built a Streamlit tool to compare transcription providers (Whisper, Gemini and A
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg"><img src="./assets/title-projects-light.svg" alt="Selected projects"></picture></h2>
 
-### Clip Insights — AI-powered research and study tool
-
-An AI-powered product built with a five-person team that turns YouTube videos into notes, summaries and a conversational research experience. I helped ship the Chrome extension and React web app, backed by Django REST APIs and LangChain-based retrieval over video transcripts.
-
-**[Install Chrome extension](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Website](https://clipinsights.org) · [GitHub organization](https://github.com/Clip-Insights)
-
-<p><a href="https://clipinsights.org"><img src="./assets/clip.svg" width="100%" alt="Clip Insights: snap a video frame, add a note, ask the chatbot, then export it all as a PDF"></a></p>
-
 ### Supabase Docs MCP Server — AI tooling and evaluation
 
 Built a Model Context Protocol (MCP) server that lets AI agents search Edge Functions documentation and, locally, query signed-in users' sample deployment records. Uses TypeScript, Deno, PostgreSQL/pgvector and row-level security, with retrieval and access tests in CI.
 
 <p><a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><img src="./assets/mcp.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></a></p>
 
-**Evaluation:** Claude Sonnet passed **71/72 trials (98.6%) with the search tool**, compared with **63/72 (87.5%) without it**. The benchmark covered 24 questions, three trials per question; gains came from three questions, and average cost per question doubled ($0.011 → $0.022).
+**Evaluation:** Claude Sonnet passed **71/72 trials (98.6%) with the search tool**, compared with **63/72 (87.5%) without it**. The benchmark covered 24 questions, three trials per question; gains came from three questions, and average cost per question doubled ($0.011 → $0.022). I measured this before adding keyword matching to the search and haven't rerun it since.
 
 <p><img src="./assets/tally.svg" width="100%" alt="Benchmark: 63 of 72 right without my server, 71 of 72 with it"></p>
 
-**[Try the hosted search demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)** · [Evaluation methodology and limitations](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md) · [Source code](https://github.com/anaswaleedtahir/supabase-docs-mcp)
+**[Read how I tested it](https://anaswaleedtahir.com/writing/does-my-search-tool-help)** · [Try the hosted search demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it) · [Evaluation methodology and limitations](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md) · [Source code](https://github.com/anaswaleedtahir/supabase-docs-mcp)
+
+### Clip Insights — AI-powered research and study tool
+
+An AI-powered product built with a five-person team that turns YouTube videos into notes, summaries and a conversational research experience. I built the chatbot, which answers questions from video transcripts using LangChain-based retrieval, and helped ship the Django REST API, Chrome extension and React web app.
+
+**[Install Chrome extension](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Website](https://clipinsights.org) · [Backend code](https://github.com/Clip-Insights/backend) · [All repositories](https://github.com/Clip-Insights)
+
+<p><a href="https://clipinsights.org"><img src="./assets/clip.svg" width="100%" alt="Clip Insights: snap a video frame, add a note, ask the chatbot, then export it all as a PDF"></a></p>
 
 ### Kosmos — Event-driven commerce backend
 
-A distributed-systems learning project with FastAPI services for identity, catalog, orders and notifications. Each service owns its database; GCP Pub/Sub handles asynchronous events, while synchronous HTTP is used where immediate results are required. Includes independent token verification using published signing keys and documented architecture decisions.
+A learning project: an online shop split into small services, each with its own database. The identity and catalog services (FastAPI) and a Next.js storefront are built. Orders and notifications are planned, and checkout is mocked until then.
 
-The diagram shows the intended storefront-to-services architecture; the repository currently describes its frontend apps as placeholders.
+Each service checks login tokens on its own using published signing keys, and the catalog publishes events to GCP Pub/Sub. The main design decisions are written up. The diagram shows the full planned design.
 
 <p><a href="https://github.com/anaswaleedtahir/kosmos"><img src="./assets/kosmos.svg" width="100%" alt="Kosmos intended architecture: a Next.js storefront, identity, catalog and order services, Pub/Sub and notifications"></a></p>
 
@@ -97,6 +97,6 @@ A Django property marketplace with listing/search workflows, reusable UI compone
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-connect-dark.svg"><img src="./assets/title-connect-light.svg" alt="Let's connect"></picture></h2>
 
-I'm interested in full-stack and AI engineering roles, especially teams building reliable SaaS products, AI-powered features, developer tools or automation systems.
+I'm interested in remote AI backend roles, especially on teams building AI features, developer tools or automation.
 
-[**Email me**](mailto:anaswaleedtahir@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/)
+[**Email me**](mailto:anaswaleedtahir@gmail.com) · [Website](https://anaswaleedtahir.com) · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/)

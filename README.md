@@ -1,12 +1,12 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" width="100%" alt="Anas Waleed Tahir, Full-Stack and AI Engineer. Open to full-time remote roles."></picture></p>
+<p><a href="https://anaswaleedtahir.com"><img src="./assets/header.svg" width="100%" alt="Anas Waleed Tahir, Full-Stack and AI Engineer. Open to full-time remote roles."></a></p>
 
 [**Email me**](mailto:anaswaleedtahir@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anas-waleed-tahir-9a5b78214/) · Lahore, Pakistan (UTC+5) · Experience with US, UK and EU teams
 
 I'm a Python-first software engineer who builds across the stack, from APIs and database design to web interfaces, AI retrieval and workflow automation. I'm currently building automations and integrations at **Joblogic**.
 
-## Professional experience
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-experience-dark.svg"><img src="./assets/title-experience-light.svg" alt="Professional experience"></picture></h2>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/career-dark.svg"><img src="./assets/career-light.svg" width="100%" alt="Timeline: Techtics.AI intern from February 2025, Devsinc from April 2025 to October 2026, Joblogic from November 2026 to now"></picture></p>
+<p><img src="./assets/career.svg" width="100%" alt="Timeline: Techtics.AI intern from February 2025, Devsinc from April 2025 to October 2026, Joblogic from November 2026 to now"></p>
 
 ### Joblogic · Software Automation Engineer
 *Nov 2026 – Present*
@@ -29,11 +29,11 @@ Built full-stack and AI features for US and EU clients, including LifeHub Educat
 
 Built a Streamlit tool to compare transcription providers (Whisper, Gemini and AssemblyAI), including cost comparisons to inform model selection.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/crowd-dark.svg"><img src="./assets/crowd-light.svg" width="100%" alt="1,500+ people across 10+ organizations use the EdTech platform I helped build"></picture></p>
+<p><img src="./assets/crowd.svg" width="100%" alt="1,500+ people across 10+ organizations use the EdTech platform I helped build"></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logins-dark.svg"><img src="./assets/logins-light.svg" width="412" alt="Logins got 30 to 40% faster after I moved analytics logging out of the login request"></picture></p>
+<p><img src="./assets/logins.svg" width="412" alt="Logins got 30 to 40% faster after I moved analytics logging out of the login request"></p>
 
-## Selected projects
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg"><img src="./assets/title-projects-light.svg" alt="Selected projects"></picture></h2>
 
 ### Clip Insights — AI-powered research and study tool
 
@@ -41,17 +41,17 @@ An AI-powered product built with a five-person team that turns YouTube videos in
 
 **[Install Chrome extension](https://chromewebstore.google.com/detail/ccgechmifoecebnimnccgahnoklklilj)** · [Website](https://clipinsights.org) · [GitHub organization](https://github.com/Clip-Insights)
 
-<p><a href="https://clipinsights.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/clip-dark.svg"><img src="./assets/clip-light.svg" width="100%" alt="Clip Insights: snap a video frame, add a note, ask the chatbot, then export it all as a PDF"></picture></a></p>
+<p><a href="https://clipinsights.org"><img src="./assets/clip.svg" width="100%" alt="Clip Insights: snap a video frame, add a note, ask the chatbot, then export it all as a PDF"></a></p>
 
 ### Supabase Docs MCP Server — AI tooling and evaluation
 
 Built a Model Context Protocol (MCP) server that lets AI agents search Edge Functions documentation and, locally, query signed-in users' sample deployment records. Uses TypeScript, Deno, PostgreSQL/pgvector and row-level security, with retrieval and access tests in CI.
 
-<p><a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mcp-dark.svg"><img src="./assets/mcp-light.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></picture></a></p>
+<p><a href="https://github.com/anaswaleedtahir/supabase-docs-mcp"><img src="./assets/mcp.svg" width="100%" alt="The same question, answered wrongly by Claude alone and correctly by Claude with my MCP server"></a></p>
 
 **Evaluation:** Claude Sonnet passed **71/72 trials (98.6%) with the search tool**, compared with **63/72 (87.5%) without it**. The benchmark covered 24 questions, three trials per question; gains came from three questions, and average cost per question doubled ($0.011 → $0.022).
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tally-dark.svg"><img src="./assets/tally-light.svg" width="100%" alt="Benchmark: 63 of 72 right without my server, 71 of 72 with it"></picture></p>
+<p><img src="./assets/tally.svg" width="100%" alt="Benchmark: 63 of 72 right without my server, 71 of 72 with it"></p>
 
 **[Try the hosted search demo](https://github.com/anaswaleedtahir/supabase-docs-mcp#try-it)** · [Evaluation methodology and limitations](https://github.com/anaswaleedtahir/supabase-docs-mcp/blob/main/docs/evals.md) · [Source code](https://github.com/anaswaleedtahir/supabase-docs-mcp)
 
@@ -61,7 +61,7 @@ A distributed-systems learning project with FastAPI services for identity, catal
 
 The diagram shows the intended storefront-to-services architecture; the repository currently describes its frontend apps as placeholders.
 
-<p><a href="https://github.com/anaswaleedtahir/kosmos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kosmos-dark.svg"><img src="./assets/kosmos-light.svg" width="100%" alt="Kosmos intended architecture: a Next.js storefront, identity, catalog and order services, Pub/Sub and notifications"></picture></a></p>
+<p><a href="https://github.com/anaswaleedtahir/kosmos"><img src="./assets/kosmos.svg" width="100%" alt="Kosmos intended architecture: a Next.js storefront, identity, catalog and order services, Pub/Sub and notifications"></a></p>
 
 **[Source code](https://github.com/anaswaleedtahir/kosmos)** · [Architecture decisions (ADRs)](https://github.com/anaswaleedtahir/kosmos/tree/main/docs/adr)
 
@@ -69,13 +69,13 @@ The diagram shows the intended storefront-to-services architecture; the reposito
 
 A Django property marketplace with listing/search workflows, reusable UI components and real-time buyer–owner messaging. Built using Django, PostgreSQL, HTMX, Alpine.js, Tailwind CSS, Django Channels and Redis.
 
-<p><a href="https://github.com/anaswaleedtahir/strata"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/strata-dark.svg"><img src="./assets/strata-light.svg" width="100%" alt="Strata: search for a property, then chat live with the owner"></picture></a></p>
+<p><a href="https://github.com/anaswaleedtahir/strata"><img src="./assets/strata.svg" width="100%" alt="Strata: search for a property, then chat live with the owner"></a></p>
 
 **[Source code](https://github.com/anaswaleedtahir/strata)** · [Architecture](https://github.com/anaswaleedtahir/strata/tree/main/docs/architecture)
 
-## Technical expertise
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-expertise-dark.svg"><img src="./assets/title-expertise-light.svg" alt="Technical expertise"></picture></h2>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"><img src="./assets/skills-light.svg" width="100%" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Postgres, Redis, Celery, Claude, Gemini, LangChain, MCP, Supabase, Google Cloud, Docker, GitHub Actions, Tailwind"></picture></p>
+<p><img src="./assets/skills.svg" width="100%" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Postgres, Redis, Celery, Claude, Gemini, LangChain, MCP, Supabase, Google Cloud, Docker, GitHub Actions, Tailwind"></p>
 
 | Area | Technologies and practices |
 | --- | --- |
@@ -85,7 +85,7 @@ A Django property marketplace with listing/search workflows, reusable UI compone
 | Data & distributed systems | PostgreSQL, Redis, Celery, GCP Pub/Sub, PgBouncer |
 | Cloud & delivery | Google Cloud, Cloud Run, Azure, AWS S3, Docker, GitHub Actions, pytest |
 
-## Education, achievements & mentorship
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-education-dark.svg"><img src="./assets/title-education-light.svg" alt="Education, achievements &amp; mentorship"></picture></h2>
 
 - **BS in Data Science** — University of the Punjab (PUCIT), 2021–2025
 - **ICPC Regional Finalist**, 2025
@@ -93,9 +93,9 @@ A Django property marketplace with listing/search workflows, reusable UI compone
 - **Amal Academy Fellowship**, 2024
 - **University project mentor** — guiding students on a webhook delivery service with the transactional outbox pattern
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contest-dark.svg"><img src="./assets/contest-light.svg" width="412" alt="13th out of 130 teams at PUCon 2023, and ICPC regional finalist in 2025"></picture></p>
+<p><img src="./assets/contest.svg" width="412" alt="13th out of 130 teams at PUCon 2023, and ICPC regional finalist in 2025"></p>
 
-## Let's connect
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-connect-dark.svg"><img src="./assets/title-connect-light.svg" alt="Let's connect"></picture></h2>
 
 I'm interested in full-stack and AI engineering roles, especially teams building reliable SaaS products, AI-powered features, developer tools or automation systems.
 
